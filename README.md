@@ -1,1 +1,1 @@
-![nort-town banner](barkzero-lang.gif./)
+![banner](./barkzero-lang.gif)
