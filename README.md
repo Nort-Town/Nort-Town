@@ -1,1 +1,1 @@
-![banner](./barkzero-lang.gif)
+![banner](./)
